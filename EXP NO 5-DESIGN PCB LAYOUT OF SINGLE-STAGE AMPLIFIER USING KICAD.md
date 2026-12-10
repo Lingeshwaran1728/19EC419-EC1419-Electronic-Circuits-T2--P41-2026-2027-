@@ -9,7 +9,14 @@
 
 
 ## Kicad circuit diagram
+<img width="1080" height="1073" alt="WhatsApp Image 2026-12-10 at 20 27 18" src="https://github.com/user-attachments/assets/710b74b0-0a6a-44a7-86cd-fec2371f2a37" />
+
 
 ## output waveform
+<img width="1080" height="914" alt="WhatsApp Image 2026-12-10 at 20 27 38" src="https://github.com/user-attachments/assets/0f22d68c-e0fa-4c85-8242-ce9c6bf81625" />
+
 
 ## result
+<img width="1080" height="560" alt="WhatsApp Image 2026-12-10 at 20 27 50" src="https://github.com/user-attachments/assets/f571bc75-fce1-4fee-b883-1402bc08b1a0" />
+
+
