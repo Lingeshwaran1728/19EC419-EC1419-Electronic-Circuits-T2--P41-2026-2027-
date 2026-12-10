@@ -16,10 +16,14 @@
 
 
 ## graph
-<img width="720" height="1280" alt="WhatsApp Image 2026-12-10 at 19 53 46" src="https://github.com/user-attachments/assets/1ac3a139-10bc-4ee5-abbe-1d83c82ab5d9" />
+<img width="1280" height="904" alt="WhatsApp Image 2026-12-10 at 19 58 42" src="https://github.com/user-attachments/assets/f7793616-2fdd-4139-b053-2952ba2a33ea" />
 
 
 ## calculation
+<img width="1080" height="1115" alt="WhatsApp Image 2026-12-10 at 19 57 57" src="https://github.com/user-attachments/assets/7fd515cf-fd32-4238-bedc-9a2990b63b43" />
+
 
 
 ## result
+<img width="1080" height="775" alt="WhatsApp Image 2026-12-10 at 19 58 10" src="https://github.com/user-attachments/assets/a2094b2b-711b-4b68-b431-756ed799ed2c" />
+
