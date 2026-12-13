@@ -6,8 +6,14 @@
 <img width="643" height="150" alt="image" src="https://github.com/user-attachments/assets/20f3fa20-64ed-4f77-bd24-223155f63f1d" />
 
 
-## tabulation
+## Circuit diagram
+<img width="920" height="1326" alt="WhatsApp Image 2026-12-13 at 22 29 51" src="https://github.com/user-attachments/assets/aaed652a-6a85-497e-a454-a7214080c5cc" />
+
 
 ## attach graph sheet
+<img width="1080" height="1340" alt="WhatsApp Image 2026-12-13 at 22 30 07" src="https://github.com/user-attachments/assets/0e67d03c-db08-4d85-b087-155ddebb4b7a" />
+
 
 ## result
+<img width="1600" height="680" alt="WhatsApp Image 2026-12-13 at 22 30 22" src="https://github.com/user-attachments/assets/19cfbe0b-0c82-4aa7-a368-4d153ed575d8" />
+
