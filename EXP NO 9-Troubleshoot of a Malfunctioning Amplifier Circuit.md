@@ -7,8 +7,14 @@
 <img width="657" height="237" alt="image" src="https://github.com/user-attachments/assets/a0ed600c-09a4-4e95-abce-8df086ebec6b" />
 
 
-## Tabulation
+## Circuit Diagram
+<img width="1600" height="1093" alt="WhatsApp Image 2026-12-13 at 22 34 30" src="https://github.com/user-attachments/assets/3e2d66ff-52f1-4e99-9f61-9e4b4d4e4b8f" />
+
 
 ## attach semilog graph
+<img width="892" height="1469" alt="WhatsApp Image 2026-12-13 at 22 35 12" src="https://github.com/user-attachments/assets/217a3e81-a70e-46d2-b0a5-c4e9264f47d2" />
+
 
 ## result
+
+<img width="1599" height="933" alt="WhatsApp Image 2026-12-13 at 22 35 34" src="https://github.com/user-attachments/assets/ea5dbdef-540f-4473-9c9e-259c925c9c72" />
