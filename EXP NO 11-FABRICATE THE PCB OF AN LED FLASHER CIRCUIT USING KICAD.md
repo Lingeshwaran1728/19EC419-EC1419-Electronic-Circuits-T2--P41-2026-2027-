@@ -7,7 +7,12 @@
 
 
 ## Kicad circuit diagram
+<img width="784" height="1388" alt="WhatsApp Image 2026-12-13 at 22 44 59" src="https://github.com/user-attachments/assets/513cc9e9-6d6e-45ae-b87e-a43354cb7cd2" />
+
 
 ## PCB 3D view
+<img width="969" height="1600" alt="WhatsApp Image 2026-12-13 at 22 45 29" src="https://github.com/user-attachments/assets/75bbabbd-0f64-44e8-b568-f3308e3e0257" />
+
 
 ## result
+<img width="1600" height="844" alt="WhatsApp Image 2026-12-13 at 22 45 45" src="https://github.com/user-attachments/assets/40b41d32-0a27-48ea-ad81-881f939c53bf" />
